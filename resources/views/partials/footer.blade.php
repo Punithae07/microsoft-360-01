@@ -1,0 +1,109 @@
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-16 mt-12 border-t border-slate-900">
+      <div class="max-w-7xl mx-auto px-8 grid gap-10 lg:grid-cols-5">
+        <div class="space-y-5">
+          <a class="inline-flex items-center gap-3" href="{{ route('home') }}">
+            <div class="flex items-center justify-center rounded-2xl bg-white px-4 py-2.5 shadow-sm">
+              <img class="h-10 w-auto object-contain mix-blend-multiply" src="{{ asset('assets/bosco-logo.png') }}" alt="Boscosoft logo" />
+            </div>
+          </a>
+          <p class="max-w-[22rem] text-sm leading-6 text-slate-500">
+            Boscosoft Technologies delivers Dynamics 365 solutions designed to streamline operations, improve customer engagement, and scale growth across industries.
+          </p>
+          <div class="flex items-center gap-3">
+            <a class="flex h-10 w-10 items-center justify-center rounded-full bg-white/5 shadow-sm text-slate-400 hover:text-white transition-colors" href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a class="flex h-10 w-10 items-center justify-center rounded-full bg-white/5 shadow-sm text-slate-400 hover:text-white transition-colors" href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a class="flex h-10 w-10 items-center justify-center rounded-full bg-white/5 shadow-sm text-slate-400 hover:text-white transition-colors" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold text-white mb-5">Quick Links</h3>
+          <ul class="space-y-3 text-sm text-slate-400">
+            <li><a class="hover:text-violet-400 transition-colors" href="{{ route('home') }}">Home</a></li>
+            <li><a class="hover:text-violet-400 transition-colors" href="{{ route('page','about') }}">About Us</a></li>
+            <li><a class="hover:text-violet-400 transition-colors" href="{{ route('page','services') }}">Services</a></li>
+            <li><a class="hover:text-violet-400 transition-colors" href="{{ route('page','industries') }}">Industries</a></li>
+            <li><a class="hover:text-violet-400 transition-colors" href="{{ route('page','contact') }}">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold text-white mb-5">Services</h3>
+          <ul class="space-y-3 text-sm text-slate-400">
+            <li><a class="hover:text-violet-400 transition-colors" href="{{ route('page','services') }}">Dynamics 365 Consulting</a></li>
+            <li><a class="hover:text-violet-400 transition-colors" href="{{ route('page','services') }}">Dynamics 365 Implementation</a></li>
+            <li><a class="hover:text-violet-400 transition-colors" href="{{ route('page','services') }}">CRM Customization & Configuration</a></li>
+            <li><a class="hover:text-violet-400 transition-colors" href="{{ route('page','services') }}">Workflow Automation</a></li>
+            <li><a class="hover:text-violet-400 transition-colors" href="{{ route('page','services') }}">Power BI Reporting</a></li>
+            <li><a class="hover:text-violet-400 transition-colors" href="{{ route('page','services') }}">Dynamics 365 Integration</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold text-white mb-5">
+Industries
+</h3>
+          <ul class="space-y-3 text-sm text-slate-400">
+            <li><a class="hover:text-violet-400 transition-colors" href="{{ route('page','industries') }}">Healthcare and Life Sciences</a></li>
+            <li><a class="hover:text-violet-400 transition-colors" href="{{ route('page','industries') }}">Education and EdTech</a></li>
+            <li><a class="hover:text-violet-400 transition-colors" href="{{ route('page','industries') }}">Manufacturing</a></li>
+            <li><a class="hover:text-violet-400 transition-colors" href="{{ route('page','industries') }}">Retail and E-commerce</a></li>
+            <li><a class="hover:text-violet-400 transition-colors" href="{{ route('page','industries') }}">Banking, Financial Services, and Insurance</a></li>
+            <li><a class="hover:text-violet-400 transition-colors" href="{{ route('page','industries') }}">Professional Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold text-white mb-5">Contact</h3>
+          <address class="not-italic space-y-3 text-sm text-slate-400">
+            <p>BoscosoftTechnologies Pvt. Ltd.</p>
+            <p>No. 231/77, S.H.C Complex,<br />Vaniyambadi Road,<br />Tirupattur District,<br />TN 635 601 INDIA.</p>
+            <p><i class="fa-solid fa-phone mr-2"></i><a href="tel:+919626800800" class="hover:text-white transition-colors">+91 9626 800 800</a></p>
+            <p><i class="fa-solid fa-envelope mr-2"></i><a href="mailto:binfo@boscosofttech.com" class="hover:text-white transition-colors">binfo@boscosofttech.com</a></p>
+          </address>
+        </div>
+      </div>
+      <div class="border-t border-white/10 px-8 py-6 mt-12 text-center text-xs text-slate-500 max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between">
+        <p>© 2026 Boscosoft Technologies. All rights reserved.</p>
+        <div class="flex gap-4 mt-4 md:mt-0">
+          <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+          <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+        </div>
+      </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 800,
+        once: true,
+        offset: 100,
+      });
+      const navToggle = document.getElementById("nav-toggle");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const mobileBackdrop = document.getElementById("mobile-backdrop");
+      const mobileClose = document.getElementById("mobile-close");
+      const siteNav = document.getElementById("site-nav");
+
+      const setNavState = () => {
+        if (!siteNav) return;
+        siteNav.classList.toggle("nav-solid", window.scrollY > 16);
+      };
+
+      setNavState();
+      window.addEventListener("scroll", setNavState, { passive: true });
+
+      if (navToggle && mobileMenu) {
+        navToggle.addEventListener("click", () =>
+          mobileMenu.classList.toggle("hidden"),
+        );
+      }
+      if (mobileBackdrop && mobileMenu) {
+        mobileBackdrop.addEventListener("click", () =>
+          mobileMenu.classList.add("hidden"),
+        );
+      }
+      if (mobileClose && mobileMenu) {
+        mobileClose.addEventListener("click", () =>
+          mobileMenu.classList.add("hidden"),
+        );
+      }
+    </script>
+  </body>
+</html>
